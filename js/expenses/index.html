@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Expenses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Expenses</h1>
+    <form>
+        <input id="desc" placeholder="Description" required>
+        <input id="amount" type="number" placeholder="Amount" min="0.01" step="0.01" required>
+        <select id="category" aria-label="Category">
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Other</option>
+        </select>
+        <button>Add</button>
+    </form>
+    <h2>Total ₹<span id="total">0</span></h2>
+    <label>Show <select id="filter"><option>All</option></select></label>
+    <ul></ul>
+    <script type="module" src="page.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+import type {Student} from "./set1"
+
+let marks: number = "72"
+let student: Student = {name: "Ravi"}
+let names: string[] = []
+names.push(10)
+
+mistakes.ts(3,5): error TS2322: Type 'string' is not assignable to type 'number'.
+mistakes.ts(4,5): error TS2741: Property 'marks' is missing in type '{ name: string; }' but required in type 'Student'.
+mistakes.ts(6,12): error TS2345: Argument of type 'number' is not assignable to parameter of type 'string'.

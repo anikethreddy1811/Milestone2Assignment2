@@ -1,0 +1,26 @@
+body {
+    max-width: 540px;
+    margin: 50px auto;
+    padding: 0 15px;
+    font: 16px Arial;
+    color: #173c35;
+}
+
+form, li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+input, select, button {
+    padding: 10px;
+    border: 1px solid #bccdc8;
+    border-radius: 6px;
+}
+
+#amount { width: 95px; }
+button { background: #176454; color: white; cursor: pointer; }
+ul { padding: 0; }
+li { padding: 12px 0; border-bottom: 1px solid #ddd; overflow-wrap: anywhere; }
+li button { margin-left: auto; background: white; color: #a22; }
